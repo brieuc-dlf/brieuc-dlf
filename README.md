@@ -8,7 +8,7 @@ partner Alix-Anne, and I run the **Arithmon program**: the hypothesis that the
 dimensionless constants of physics are *counts*, arithmetic and topological
 invariants of a compact geometry, with no continuously adjustable parameter.
 The two activities are full-time and run in parallel. The research started in
-late 2024 as a way of learning physics, with AI systems as collaborators, and
+early 2025 as a way of learning physics, with AI systems as collaborators, and
 turned into something I could not put down.
 
 Everything about the program itself, charter, open problems, confrontations
