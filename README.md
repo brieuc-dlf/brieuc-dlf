@@ -43,7 +43,7 @@ The hypothesis, its metaphors, and the proofs that keep it honest.
 - [God's Diabolo](https://arithmon.substack.com/p/gods-diabolo) — stability as motion, not as setting
 - [What if the universe was a Lego set?](https://arithmon.substack.com/p/what-if-the-universe-was-a-lego-set)
 - [13 Theorems, Zero Trust Required](https://arithmon.substack.com/p/13-theorems-zero-trust-required) — what the Lean 4 proofs actually buy you
-- [All fourteen posts →](https://arithmon.github.io/K7/wiki/Blog-Index.html#ideas)
+- [All sixteen posts →](https://arithmon.github.io/K7/wiki/Blog-Index.html#ideas)
 
 ### The Story: an independent researcher, an AI, and a year of unorthodox work
 
