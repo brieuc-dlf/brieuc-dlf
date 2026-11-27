@@ -72,7 +72,7 @@ organisation and is deliberately sober.
 | **The method** | [Arithmon/Sieve](https://github.com/Arithmon/Sieve): how surprising is a claimed exact relation? Frozen inputs, dated DOIs |
 | **The map** | [Arithmon/Atlas](https://github.com/Arithmon/Atlas): annotated map of adjacent work |
 | **Publications** | Zenodo concept DOI [10.5281/zenodo.16891489](https://doi.org/10.5281/zenodo.16891489), always the current version |
-| **Workshop** | Poster at [MATH-AI 2026](https://neurips.cc/virtual/2026/loc/atlanta/workshop/137559), the NeurIPS workshop on mathematical reasoning and AI (Atlanta, 12 December 2026): *Failure-Driven Verification in Human-AI Mathematics: An Explicit K3 Case Study* · [preprint](https://doi.org/10.5281/zenodo.23117970) |
+| **Workshop** | Poster at [MATH-AI 2026](https://neurips.cc/virtual/2026/loc/atlanta/168465), the NeurIPS workshop on mathematical reasoning and AI (Atlanta, 12 December 2026): *Failure-Driven Verification in Human-AI Mathematics: An Explicit K3 Case Study* · [preprint](https://doi.org/10.5281/zenodo.23117970) |
 | **Identity** | ORCID [0009-0000-0641-9740](https://orcid.org/0009-0000-0641-9740) · [ResearchGate](https://www.researchgate.net/profile/Brieuc-De-La-Fourniere) |
 
 If you want to argue with any of it, the confrontations scoreboard records every
