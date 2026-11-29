@@ -3,7 +3,7 @@
 Independent researcher. Beaune, Burgundy.
 
 I trained at the National School of Arts in Dijon, not in a physics department. I co-own
-[Galerie Cadran Solaire](https://galeriecadransolaire.com) in Beaune with my
+[galerie cadran solaire](https://galeriecadransolaire.com) in Beaune with my
 partner Alix-Anne, and I run the **Arithmon program**: the hypothesis that the
 dimensionless constants of physics are *counts*, arithmetic and topological
 invariants of a compact geometry, with no continuously adjustable parameter.
