@@ -71,7 +71,7 @@ organisation and is deliberately sober.
 | **The proofs** | [Arithmon/K7-Lean](https://github.com/Arithmon/K7-Lean): Lean 4 formal core, and `pip install giftpy` |
 | **The method** | [Arithmon/Sieve](https://github.com/Arithmon/Sieve): how surprising is a claimed exact relation? Frozen inputs, dated DOIs |
 | **The map** | [Arithmon/Atlas](https://github.com/Arithmon/Atlas): annotated map of adjacent work |
-| **Publications** | Zenodo concept DOI [10.5281/zenodo.16891489](https://doi.org/10.5281/zenodo.16891489), always the current version · essay *Arithmon: When Does Counting Become Physics?* [10.5281/zenodo.25492802](https://doi.org/10.5281/zenodo.25492802) · companion essay *1.56 Billion Ways to Predict the Universe?* [10.5281/zenodo.25572362](https://doi.org/10.5281/zenodo.25572362) |
+| **Publications** | Zenodo concept DOI [10.5281/zenodo.16891489](https://doi.org/10.5281/zenodo.16891489), always the current version · essay *Arithmon: When Does Counting Become Physics?* [PhilPapers](https://philpapers.org/rec/DELAWD-3), [10.5281/zenodo.25492802](https://doi.org/10.5281/zenodo.25492802) · companion essay *1.56 Billion Ways to Predict the Universe?* [PhilPapers](https://philpapers.org/rec/DELBWU), [10.5281/zenodo.25572362](https://doi.org/10.5281/zenodo.25572362) |
 | **Workshop** | Poster at [MATH-AI 2026](https://neurips.cc/virtual/2026/loc/atlanta/168465), the NeurIPS workshop on mathematical reasoning and AI (Atlanta, 12 December 2026): *Failure-Driven Verification in Human-AI Mathematics: An Explicit K3 Case Study* · [preprint](https://doi.org/10.5281/zenodo.23117970) |
 | **Identity** | ORCID [0009-0000-0641-9740](https://orcid.org/0009-0000-0641-9740) · [ResearchGate](https://www.researchgate.net/profile/Brieuc-De-La-Fourniere) |
 
